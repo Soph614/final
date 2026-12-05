@@ -350,6 +350,7 @@ figcaption {
 .menu-item-name {
   font-size: 115%;
   padding-bottom: .2rem;
+  padding-top: .2rem;
 }
 
 /* ABOUT Styles */
