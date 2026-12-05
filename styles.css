@@ -50,6 +50,10 @@ nav a {
   font-size: 130%;
 }
 
+.current-page-indicator {
+  border-bottom: 3px solid var(--lightest);
+}
+
 /* Code copied from hero.css, but altered: */
 .hero {
     /* background-image is layering TWO backgrounds:
