@@ -374,22 +374,36 @@ figcaption {
 .contact-page {
   background-color: var(--lightest);
   padding: 5rem;
-  line-height: 1.4;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-info-container {
+  padding: .5rem 9rem .5rem 1rem;
+  border: 1px solid var(--third-lightest);
+  border-left: 10px solid var(--third-lightest);
+  color: var(--darkest);
+  border-radius: 10px;
 }
 
 .contact-page h2 {
   font-size: 180%;
-  color: var(--darkest);
+  padding-bottom: .5rem;
 }
 
 .contact-page p {
-  color: var(--darkest);
   font-size: 140%;
+  padding-bottom: 0rem;
+  line-height: 1.1;
+}
+
+.contact-page address {
+  padding-top: .3rem;
 }
 
 .contact-page address p {
-  color: var(--darkest);
   font-size: 140%;
+  line-height: 0.6;
 }
 
 @media (max-width: 1400px) {
