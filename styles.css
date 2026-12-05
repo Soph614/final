@@ -496,4 +496,8 @@ figcaption {
   .menu-item-image {
     padding: 1rem;
   }
+
+  .menu-item-images-container {
+    border: 1.5rem solid var(--third-lightest);
+  }
 }
