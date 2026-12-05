@@ -57,7 +57,7 @@ nav a {
      2. The actual photo
      The dark gradient helps make the white text easier to read. */
   background-image:
-    url("images/PossibleHero4.png");
+    url("images/PossibleHero4.jpg");
   min-height: 40vh;
   background-size: cover;
   background-position: center;
@@ -254,45 +254,6 @@ footer p {
 
 
 
-/* MENU Styles */
-/* .menu {
-  padding: 3rem;
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  grid-gap: 2.5rem;
-  background-color: var(--lightest);
-  line-height: 1.3;
-}
-
-.menu-item-image {
-  max-width: 250px;
-  max-height: 150px;
-  padding-top: .2rem;
-}
-
-.special-label {
-  background-color: var(--darkest);
-  color: var(--lightest);
-  padding: 1rem 2rem;
-  margin-left: 2rem;
-  margin-right: 2rem;
-  text-align: center;
-  border-radius: 10px;
-}
-
-.menu h3 {
-  color: var(--second-darkest);
-  font-size: 140%;
-  padding-bottom: .5rem;
-  padding-top: 0rem;
-}
-
-.menu-item-name {
-  font-size: 115%;
-  padding-bottom: .2rem;
-}
-  */
-
 /* TEST MENU STYLES */
 .menu {
   padding: 3rem;
@@ -313,6 +274,7 @@ footer p {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: space-between;
 }
 
 figcaption {
@@ -323,11 +285,14 @@ figcaption {
   grid-area: sides;
 }
 
+.currently-popular-section h3 {
+  text-align: center;
+}
+
 .menu-item-image {
   max-width: 250px;
   max-height: 150px;
   padding-top: .2rem;
-  justify-content: space-between;
   align-items: space-evenly;
 }
 
@@ -482,6 +447,20 @@ figcaption {
 
   .menu-item-image {
     padding: 1rem;
+  }
+
+  .menu-item-images-container {
+    border: 2rem solid var(--third-lightest);
+    border-top: 0rem;
+    border-radius: 0px 0px 10px 10px
+  }
+
+  .currently-popular-section h3 {
+    padding: 2rem;
+    font-size: 199%;
+    background-color: var(--third-lightest);
+    color: var(--darkest);
+    border-radius: 10px 10px 0px 0px;
   }
 }
 
