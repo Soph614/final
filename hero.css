@@ -49,7 +49,7 @@ nav a:hover {
      The dark gradient helps make the white text easier to read. */
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),
-    url("images/gradient-hero.png");
+    url("images/PossibleHero4.png");
   min-height: 47vh;
   background-size: cover;
   background-position: center;

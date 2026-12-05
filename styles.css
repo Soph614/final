@@ -1,3 +1,9 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 :root {
   --second-darkest: #4CAF50;
   --third-lightest: #A5D6A7;
@@ -51,7 +57,7 @@ nav a {
      2. The actual photo
      The dark gradient helps make the white text easier to read. */
   background-image:
-    url("images/light-gradient-hero.png");
+    url("images/PossibleHero4.png");
   min-height: 40vh;
   background-size: cover;
   background-position: center;
@@ -64,6 +70,9 @@ nav a {
 }
 
 .hero-content {
+  background-color: rgba(165, 214, 167, .6);
+  padding: 2rem 3rem;
+  border-radius: 8px;
   text-align: center;
   color: white;
   max-width: 600px;
@@ -243,14 +252,32 @@ footer p {
   padding-top: 0px;
 }
 
+
+
 /* MENU Styles */
-.menu {
+/* .menu {
   padding: 3rem;
   display: grid;
   grid-template-columns: 2fr 1fr;
   grid-gap: 2.5rem;
   background-color: var(--lightest);
   line-height: 1.3;
+}
+
+.menu-item-image {
+  max-width: 250px;
+  max-height: 150px;
+  padding-top: .2rem;
+}
+
+.special-label {
+  background-color: var(--darkest);
+  color: var(--lightest);
+  padding: 1rem 2rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  text-align: center;
+  border-radius: 10px;
 }
 
 .menu h3 {
@@ -264,7 +291,66 @@ footer p {
   font-size: 115%;
   padding-bottom: .2rem;
 }
+  */
 
+/* TEST MENU STYLES */
+.menu {
+  padding: 3rem;
+  display: grid;
+  grid-gap: 2.5rem;
+  grid-template-columns: 3fr 2fr 1fr;
+  grid-template-areas: 'main sides images';
+  background-color: var(--lightest);
+  line-height: 1.3;
+}
+
+.main-menu-items-container {
+  grid-area: main;
+}
+
+.menu-item-images-container {
+  grid-area: images;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+figcaption {
+  text-align: center;
+}
+
+.soups-salads-sides-etc-container {
+  grid-area: sides;
+}
+
+.menu-item-image {
+  max-width: 250px;
+  max-height: 150px;
+  padding-top: .2rem;
+  justify-content: space-between;
+  align-items: space-evenly;
+}
+
+.special-label {
+  background-color: var(--darkest);
+  color: var(--lightest);
+  padding: 1rem 2rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.menu h3 {
+  color: var(--second-darkest);
+  font-size: 140%;
+  padding: .5rem 0rem;
+}
+
+.menu-item-name {
+  font-size: 115%;
+  padding-bottom: .2rem;
+}
 
 /* ABOUT Styles */
 .about-wrapper h1 {
@@ -290,7 +376,7 @@ footer p {
   align-items: center;
   justify-content: center;
   background-color: var(--lightest);
-  padding: 2rem;
+  padding: 4rem 2rem;
 }
 
 .farmers-section {
@@ -378,9 +464,7 @@ footer p {
   }
 }
 
-
-
-@media (max-width: 650px) {
+@media (max-width: 740px) {
   .special {
     margin: .5rem 5rem;
   }
@@ -388,6 +472,15 @@ footer p {
   .review-box {
     margin: .5rem 1rem;
     grid-template-rows: 3fr 1fr;
+  }
+
+  .menu {
+    grid-template-areas: "images" "main" "sides";
+    grid-template-columns: none;
+  }
+
+  .menu-item-image {
+    padding: 1rem;
   }
 }
 
@@ -399,5 +492,14 @@ footer p {
   .review-box {
     margin: .5rem .3rem;
     grid-template-rows: 3.5fr 1fr;
+  }
+
+  .menu {
+    grid-template-areas: "images" "main" "sides";
+    grid-template-columns: none;
+  }
+
+  .menu-item-image {
+    padding: 1rem;
   }
 }
